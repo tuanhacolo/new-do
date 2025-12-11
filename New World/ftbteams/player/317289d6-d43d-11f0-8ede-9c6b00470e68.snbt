@@ -1,0 +1,17 @@
+{
+	id: "317289d6-d43d-11f0-8ede-9c6b00470e68"
+	type: "player"
+	player_name: "tuanhacolo"
+	ranks: {
+		317289d6-d43d-11f0-8ede-9c6b00470e68: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "tuanhacolo"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFFE59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

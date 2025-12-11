@@ -1,0 +1,22 @@
+{
+	version: 1
+	uuid: "317289d6d43d11f08ede9c6b00470e68"
+	name: "tuanhacolo#317289d6"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		0470194500CBE26C: 1
+	}
+	started: {
+		1D4E5CDD59FFB7A0: 1765437052641L
+		2574E7CF699D5B45: 1765437052641L
+		0470194500CBE26C: 1765437052641L
+		0000000000000001: 1765437052641L
+	}
+	completed: {
+		2574E7CF699D5B45: 1765437052647L
+		0470194500CBE26C: 1765437052647L
+	}
+	claimed_rewards: { }
+	player_data: { }
+}
